@@ -27,11 +27,11 @@ input,textarea{padding:10px;border-radius:10px;border:1px solid #2a2f3f;backgrou
 
 /* Base font size for the whole page */
 body {
-  font-size: 16px;   /* 原来浏览器默认大约 14px，这里整体调大 */
+  font-size: 16px;
   line-height: 1.6;
 }
 
-/* Form labels slightly bigger (原来14px) */
+/* Form labels slightly bigger */
 label {
   font-size: 16px;
 }
@@ -43,12 +43,12 @@ input, textarea, select {
 
 /* Buttons larger text */
 .btn {
-  font-size: 18px;       /* 比正文更大 */
-  padding: 12px 18px;    /* 内边距也适当增加，按钮更协调 */
+  font-size: 18px;
+  padding: 12px 18px;
 }
 
 /* Headings can also scale a bit */
-h1 { font-size: 2rem; }  /* 大约 32px */
-h2 { font-size: 1.5rem; }/* 大约 24px */
-h3 { font-size: 1.25rem; }/* 大约 20px */
+h1 { font-size: 2rem; }
+h2 { font-size: 1.5rem; }
+h3 { font-size: 1.25rem; }
 
